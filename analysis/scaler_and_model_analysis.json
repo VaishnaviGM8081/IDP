@@ -1,0 +1,304 @@
+{
+  "scalers": {
+    "steady_input_scaler": {
+      "type": "StandardScaler",
+      "module": "sklearn.preprocessing._data",
+      "n_features_in_": "5",
+      "scale_": [
+        10.0,
+        9.273618495495704,
+        0.24650912473006636,
+        9.008805073723128,
+        0.4916660830178166
+      ],
+      "mean_": [
+        35.0,
+        7.0,
+        0.2926136340988292,
+        0.6098909052935514,
+        0.4090909090909091
+      ],
+      "var_": [
+        100.0,
+        86.0,
+        0.06076674857518342,
+        81.15856885633958,
+        0.24173553719008256
+      ]
+    },
+    "fourier_input_scaler": {
+      "type": "StandardScaler",
+      "module": "sklearn.preprocessing._data",
+      "n_features_in_": "18",
+      "scale_": [
+        2.3455312203344505,
+        8.771856387683133,
+        0.24460402588288457,
+        8.941506125522784,
+        0.4867044007485541,
+        165.88745121618004,
+        0.5774455256332609,
+        0.2901736303770594,
+        0.7054517021036095,
+        0.7087352629860373,
+        0.7054219144869488,
+        0.7087722552406938,
+        0.7053797498439875,
+        0.7088096811994492,
+        0.7053408603222575,
+        0.7088522873140083,
+        0.7053153431006529,
+        0.7088747138909006
+      ],
+      "mean_": [
+        21.63485070974058,
+        4.326970141948116,
+        0.2838099585632724,
+        1.0037876593383923,
+        0.3854625550660793,
+        364.03904171708865,
+        0.9934924130983983,
+        0.4992424184273554,
+        0.001869065433146174,
+        0.0053602387851475215,
+        0.0001323425089753526,
+        0.004668812829102159,
+        0.0004586316698708967,
+        0.005294956502559806,
+        0.00022852003557960265,
+        0.004759817737247202,
+        0.00013169085030724352,
+        0.005185750866061732
+      ],
+      "var_": [
+        5.501516705563617,
+        76.94546448613738,
+        0.059831129478114864,
+        79.95053179276147,
+        0.23688117370800912,
+        27518.646471000513,
+        0.3334433350738729,
+        0.08420073576620228,
+        0.4976621040008799,
+        0.5023056729998875,
+        0.4976200774384322,
+        0.5023581097989791,
+        0.4975605914899664,
+        0.5024111641620649,
+        0.4975057292401424,
+        0.5024715652303013,
+        0.49746973321319177,
+        0.5025033599939062
+      ]
+    },
+    "fourier_output_scaler": {
+      "type": "StandardScaler",
+      "module": "sklearn.preprocessing._data",
+      "n_features_in_": "1",
+      "scale_": [
+        166.26365925897784
+      ],
+      "mean_": [
+        364.1848001220538
+      ],
+      "var_": [
+        27643.604390185483
+      ]
+    }
+  },
+  "model_configs": {
+    "steady_model": {
+      "class_name": "Sequential",
+      "layers": [
+        {
+          "class": "InputLayer",
+          "name": "input_layer_1",
+          "units": null,
+          "activation": null,
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": "float32"
+        },
+        {
+          "class": "Dense",
+          "name": "dense_4",
+          "units": 128,
+          "activation": "relu",
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": {
+            "module": "keras",
+            "class_name": "DTypePolicy",
+            "config": {
+              "name": "float32"
+            },
+            "registered_name": null
+          }
+        },
+        {
+          "class": "Dense",
+          "name": "dense_5",
+          "units": 128,
+          "activation": "relu",
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": {
+            "module": "keras",
+            "class_name": "DTypePolicy",
+            "config": {
+              "name": "float32"
+            },
+            "registered_name": null,
+            "shared_object_id": 139708059011360
+          }
+        },
+        {
+          "class": "Dense",
+          "name": "dense_6",
+          "units": 64,
+          "activation": "relu",
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": {
+            "module": "keras",
+            "class_name": "DTypePolicy",
+            "config": {
+              "name": "float32"
+            },
+            "registered_name": null,
+            "shared_object_id": 139708059011360
+          }
+        },
+        {
+          "class": "Dense",
+          "name": "dense_7",
+          "units": 1,
+          "activation": "linear",
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": {
+            "module": "keras",
+            "class_name": "DTypePolicy",
+            "config": {
+              "name": "float32"
+            },
+            "registered_name": null,
+            "shared_object_id": 139708059011360
+          }
+        }
+      ],
+      "raw_config_keys": [
+        "name",
+        "trainable",
+        "dtype",
+        "layers",
+        "build_input_shape"
+      ]
+    },
+    "fourier_model": {
+      "class_name": "Sequential",
+      "layers": [
+        {
+          "class": "InputLayer",
+          "name": "input_layer_7",
+          "units": null,
+          "activation": null,
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": "float32"
+        },
+        {
+          "class": "Dense",
+          "name": "dense_28",
+          "units": 256,
+          "activation": "relu",
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": {
+            "module": "keras",
+            "class_name": "DTypePolicy",
+            "config": {
+              "name": "float32"
+            },
+            "registered_name": null
+          }
+        },
+        {
+          "class": "Dense",
+          "name": "dense_29",
+          "units": 256,
+          "activation": "relu",
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": {
+            "module": "keras",
+            "class_name": "DTypePolicy",
+            "config": {
+              "name": "float32"
+            },
+            "registered_name": null,
+            "shared_object_id": 139708059011360
+          }
+        },
+        {
+          "class": "Dense",
+          "name": "dense_30",
+          "units": 128,
+          "activation": "relu",
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": {
+            "module": "keras",
+            "class_name": "DTypePolicy",
+            "config": {
+              "name": "float32"
+            },
+            "registered_name": null,
+            "shared_object_id": 139708059011360
+          }
+        },
+        {
+          "class": "Dense",
+          "name": "dense_31",
+          "units": 64,
+          "activation": "relu",
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": {
+            "module": "keras",
+            "class_name": "DTypePolicy",
+            "config": {
+              "name": "float32"
+            },
+            "registered_name": null,
+            "shared_object_id": 139708059011360
+          }
+        },
+        {
+          "class": "Dense",
+          "name": "dense_32",
+          "units": 1,
+          "activation": "linear",
+          "rate": null,
+          "batch_input_shape": null,
+          "dtype": {
+            "module": "keras",
+            "class_name": "DTypePolicy",
+            "config": {
+              "name": "float32"
+            },
+            "registered_name": null,
+            "shared_object_id": 139708059011360
+          }
+        }
+      ],
+      "raw_config_keys": [
+        "name",
+        "trainable",
+        "dtype",
+        "layers",
+        "build_input_shape"
+      ]
+    }
+  }
+}
